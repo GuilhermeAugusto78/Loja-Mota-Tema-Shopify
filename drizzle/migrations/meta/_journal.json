@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797127280442,
+      "tag": "0000_create_customer_profiles_and_demo_orders",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797127547117,
+      "tag": "0001_restrict_customer_profile_trigger_function",
+      "breakpoints": true
+    }
+  ]
+}
